@@ -22,6 +22,7 @@ public class Main {
         Livre l9= new Livre("Ma Patrie", "Seydou BK","9");
         Livre l10= new Livre("la vie", "Amar", "10");
 
+        System.out.println(l1);
         System.out.println(l2);
         System.out.println(l3);
         System.out.println(l4);
