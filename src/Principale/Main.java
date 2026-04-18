@@ -1,5 +1,6 @@
 package Principale;
 
+import Entites.Emprunt;
 import Entites.Lecteur;
 import Entites.Livre;
 
@@ -54,5 +55,9 @@ public class Main {
         System.out.println(L9);
         System.out.println(L10);
 
-        }
+        Emprunt e1= new Emprunt(10 / 18 / 2008, "pagne niur", "Amar Zouboye", 10, 2);
+        Emprunt e2= new Emprunt(10/18/2008, "page noir", "Amar Zouboye", 10, 2);
+        System.out.println(e2);
+        System.out.println(e1);
+    }
 }
