@@ -45,7 +45,7 @@ public class Main {
         Lecteur L9=new Lecteur("Pah", "Zouboye", "DMK73", 99);
         Lecteur L10=new Lecteur("fatoumata", "Diallo", "DMK73", 47);
 
-
+        System.out.println(L1);
         System.out.println(L2);
         System.out.println(L3);
         System.out.println(L4);
