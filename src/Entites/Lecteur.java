@@ -55,7 +55,7 @@ public class Lecteur {
                 ", Prenom='" + Prenom + '\'' +
                 ", Adresse='" + Adresse + '\'' +
                 ", Age=" + Age +
-                '}'
+                '}';
       System.out.println(s);
       return s;
     }

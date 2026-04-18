@@ -45,6 +45,6 @@ public class Livre {
                 ", Auteur='" + Auteur + '\'' +
                 ", Isbn='" + Isbn + '\'' +
                 '}';
-        return s
+        return s;
     }
 }
