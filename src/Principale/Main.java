@@ -32,5 +32,27 @@ public class Main {
         System.out.println(l10);
 
 
+        Lecteur L1= new Lecteur();
+        Lecteur L2=new Lecteur("Amar", "Zouboye", "DMK73", 22);
+        Lecteur L3=new Lecteur("Mariam", "Zouboye", "DMK73", 33);
+        Lecteur L4=new Lecteur("Tom", "traore", "DMK73", 44);
+        Lecteur L5=new Lecteur("coumba", "kane", "DMK73", 55);
+        Lecteur L6=new Lecteur("boureima", "Kanné", "DMK73", 66);
+        Lecteur L7=new Lecteur("oumar", "Diarra", "DMK73", 77);
+        Lecteur L8=new Lecteur("adou", "Zouboye", "DMK73", 88);
+        Lecteur L9=new Lecteur("Pah", "Zouboye", "DMK73", 99);
+        Lecteur L10=new Lecteur("fatoumata", "Diallo", "DMK73", 47);
+
+
+        System.out.println(L2);
+        System.out.println(L3);
+        System.out.println(L4);
+        System.out.println(L5);
+        System.out.println(L6);
+        System.out.println(L7);
+        System.out.println(L8);
+        System.out.println(L9);
+        System.out.println(L10);
+
         }
 }
